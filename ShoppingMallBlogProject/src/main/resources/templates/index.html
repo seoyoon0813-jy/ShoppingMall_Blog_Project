@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome!</h2>
+
+<div th:if="${session.loginUser != null}">
+  <p>로그인됨: <span th:text="${session.loginUser.username}"></span></p>
+  <a href="/logout">로그아웃</a>
+</div>
+
+<div th:if="${session.loginUser == null}">
+  <a href="/login">로그인</a>
+  <a href="/register">회원가입</a>
+</div>
+
+</body>
+</html>
