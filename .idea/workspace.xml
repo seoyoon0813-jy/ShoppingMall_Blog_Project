@@ -5,11 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e9b92642-e146-4942-ab6b-8981aac29e59" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/controller/HomeController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/controller/LoginController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/controller/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/domain/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/repository/ProductRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/java/com/lsy/ShoppingMallBlogProject/service/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/templates/product-form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/templates/product-list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ShoppingMallBlogProject/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/ShoppingMallBlogProject/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,8 +49,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
-        <option value="HTML File" />
         <option value="Class" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
